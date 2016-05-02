@@ -12,7 +12,7 @@ Voici un exemple très simpliste d'un layout :
        {% block content %}{% endblock %}
       </div>
       <div id="footer">
-       {% block footer %}{% endblock %}
+       {% block javascript %}{% endblock %}
       </div>
      </body>
      </html>
@@ -27,13 +27,33 @@ Une fois que vous avez spécifié que ce template enfant hérite de la base, vou
 
 Par exemple, vous pouvez avoir la même structuration de page pour tout votre site, mais certaines pages doivent charger une librairie Javascript spécifique, dans ce cas, vous devez réécrire le block correspondant.
 
+Vous devez donc créer un thème enfant `index.html.twig` qui hérite de `base.html.twig` et choisir parmi ces blocks suivants lesquels vous souhaitez réécrire 
+* `{% block content %}`
+* `{% block stylesheet %}`
+* `{% block javascript %}`
+
 ## Charger dans des blocks spécifiques les fichiers de style et le javascript nécéssaire
+Pensez bien à mettre vos ressources web publiques dans le dossier spécifique '**web**' et de les charger facilement avec 
+`{{ asset('css/bootstrap.min.css') }}`
+
+Exemple
+
+    {% block stylesheets %}
+         <link rel="stylesheet" href="{{ asset(...) }}" type="text/css" />
+         ...
+    {% endblock %}
+
+>À votre avis, où allons-nous mettre ce block? ;)
+
 
 
 ## Manipuler les principales syntaxes
     {% for item in array %}
-
+    
+Exemple 
 ## Travailler avec les données envoyés par le contrôleur
 dump
+
+## Intégrer un footer en include
 
 ## Utilisation d'un macro Twig
