@@ -1,0 +1,13 @@
+## Créer un dossier de projet
+## Clone le repo
+Ne pas oublier le .git
+## php bin/composer install
+Installation de toutes les dépendances de Symfony pour le projet et le paquet fixtures (déjà présent dans le composer.json)
+
+Lien vers la doc : https://packagist.org/packages/doctrine/doctrine-fixtures-bundle
+
+## Créer une base de donnée vierge sur PhpMyAdmin (votre local)
+## Créer la structure de votre base de donnée depuis Doctrine
+    schema:update ...
+## Insérer les données présentes (mocks) dans votre base de données via fixtures-bundle 
+doctrine:fixtures:load
