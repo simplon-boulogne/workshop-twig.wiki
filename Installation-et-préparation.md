@@ -15,6 +15,6 @@ Lien vers la doc : https://packagist.org/packages/doctrine/doctrine-fixtures-bun
 
 ## Créer une base de donnée vierge sur PhpMyAdmin (votre local)
 ## Créer la structure de votre base de donnée depuis Doctrine
-    schema:update ...
+    php bin/composer schema:update --force
 ## Insérer les données présentes (mocks) dans votre base de données via fixtures-bundle 
-doctrine:fixtures:load
+    php bin/console doctrine:fixtures:load
