@@ -1,6 +1,13 @@
 ## Créer un dossier de projet
-## Clone le repo
-Ne pas oublier le .git
+    sudo mkdir workshop_twig
+
+## Cloner le repo
+    cd workshop_twig
+    git init
+
+Permet de ne pas oublier d'initialiser votre projet local avec un dossier .git
+
+
 ## php bin/composer install
 Installation de toutes les dépendances de Symfony pour le projet et le paquet fixtures (déjà présent dans le composer.json)
 
