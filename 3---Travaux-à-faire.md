@@ -47,21 +47,20 @@ Exemple
 
 
 
-## Manipuler les principales syntaxes
+## Manipuler les principales syntaxes (tags et filtres)
 Maintenant, nous allons travailler un peu notre vue `index.html.twig`
 Dans le contrôleur, nous avons fait en sorte de binder le paramètre `peoples` qui fetch tout le contenu de l'entité `Simplon` (déjà créé dans le projet)
 
 Vous allez donc utiliser les tags principaux de Twig pour afficher les contenus de l'entité
 * Grâce à une boucle, vous allez afficher les propriétés de chaque `people`
-    
-    {% for people in peoples %}
-    
 * Grâce aux conditions, vous allez afficher l'image `babyCoder.png` pour les personnes qui ont comme valeur `apprenant` pour la propriété `fonction`
 * Et afficher l'image `ninja.png` pour les personnes qui ont comme valeur `formateur` pour la propriété `fonction`
-    
-    {% if ... %}
+* Utiliser un filtre Twig pour dire de mettre la première lettre de leur nom et de leur prénom en Majuscule
 
-Exemple 
+Exemples de tags
+* `{% for people in peoples %}`
+* `{% if people.fonction == ... %}`
+ 
 ## Travailler avec les données envoyés par le contrôleur
 dump
 
