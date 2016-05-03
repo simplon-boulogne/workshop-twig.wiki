@@ -101,5 +101,3 @@ Bravo, vous avez à présent manipuler les principales fonctionnalités du moteu
 Vous êtes à présent bien armé pour affronter les regardes des gros dev Symfony qui vous demanderont d'afficher leurs méchantes données
 
 See you next workshop!
-
-_Ce programme vous a été présenté par notre cher Justin et Maxime, enjoy!_
