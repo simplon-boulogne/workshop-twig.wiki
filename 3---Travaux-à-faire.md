@@ -72,10 +72,20 @@ Exemples de tags
 Nous allons à présent utiliser le tag `{% include '...' %}` pour charger plus facilement des portions de code qui seraient amenés à être réutilisé
 
 Par exemple, nous pouvons très bien faire un petit include de notre cher footer.
-Pensez donc à faire de votre block footer une page twig à part entière :)
+**Pensez donc à faire de votre block footer une page Twig à part entière :)**
 
 ## Utilisation d'un macro Twig
 Voici une fonctionnalité intéressante de la part de Twig, l'utilisation des macros.
 Un macro permet de définir une fonction Twig dans un fichier à part entière et de l'implémenter ailleurs.
 
-Voici un exemple de définition d'un macro dans un fichier 
+Voici un exemple de définition d'un macro dans un fichier `functions.html.twig`
+
+    {% macro input(type) %}
+        <input type="{{ type|default('text') }}" />
+    {% endmacro %}
+
+Et un exemple d'intégration de ce macro dans une autre vue Twig
+
+    {% import "::functions.html.twig" as funcs %}
+    {{ funcs.input() }}
+
