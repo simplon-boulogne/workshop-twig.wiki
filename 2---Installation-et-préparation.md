@@ -17,9 +17,15 @@ Lien vers la doc `fixtures` (permet de générer des données dans votre base de
 Accèder à votre instance de PhpMyAdmin et créez une nouvelle base de données.
 
 ## Créer la structure de votre base de donnée depuis Doctrine
+Nous allons modifier notre fichier `parameters.yml` pour y indiquer vos identifiants d'accès à votre base de donnée locale.
+Ensuite nous allons créer le schema de notre Entité dans la base de donnée avec la commande suivante 
+
     php bin/console doctrine:schema:update --force
 
-## Insérer les données présentes (mocks) dans votre base de données via `fixtures-bundle` 
+## Insérer les données présentes
+Les données existent déjà dans le projet, elles sont stockés `'src/DataFixtures/ORM/LoadSimplon.php'`
+Grâce à la commande suivante nous allons utiliser `fixtures` pour insérer ces données.
+
     php bin/console doctrine:fixtures:load
 
 Vous êtes à présent prêt pour démarrer :D
