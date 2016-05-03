@@ -96,6 +96,10 @@ Vous allez donc créer un macro externe `functions.html.twig` et le charger dans
 
 ## You win
 
+Voici un petit screen des vues que vous devez normalement avoir dans votre projet
+
+![web](https://github.com/simplon-boulogne/workshop-twig/blob/master/web/screens/arbo.png)
+
 Bravo, vous avez à présent manipuler les principales fonctionnalités du moteur de template Twig! Vous pouvez être fier de vous :)
 
 Vous êtes à présent bien armé pour affronter les regardes des gros dev Symfony qui vous demanderont d'afficher leurs méchantes données
