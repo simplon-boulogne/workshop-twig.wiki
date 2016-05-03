@@ -23,7 +23,7 @@ Ensuite nous allons créer le schema de notre Entité dans la base de donnée av
     php bin/console doctrine:schema:update --force
 
 ## Insérer les données présentes
-Les données existent déjà dans le projet, elles sont stockés `'src/DataFixtures/ORM/LoadSimplon.php'`
+Les données existent déjà dans le projet, elles sont stockés dans `'src/DataFixtures/ORM/LoadSimplon.php'`.
 Grâce à la commande suivante nous allons utiliser `fixtures` pour insérer ces données.
 
     php bin/console doctrine:fixtures:load
