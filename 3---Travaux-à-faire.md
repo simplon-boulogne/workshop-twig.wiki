@@ -47,7 +47,10 @@ Exemple
 
 >À votre avis, où allons-nous mettre ce block? ;)
 
+## Voir les données envoyés par le contrôleur
+`{% dump(peoples) %}`
 
+Cette commande permet de voir le contenu de votre entité sur votre vue là où vous le désirez, peut être très utile pour le debug.
 
 ## Manipuler les principales syntaxes (tags et filtres)
 Maintenant, nous allons travailler un peu notre vue `index.html.twig`
@@ -59,14 +62,11 @@ Vous allez donc utiliser les tags principaux de Twig pour afficher les contenus 
 * Et afficher l'image `ninja.png` pour les personnes qui ont comme valeur `formateur` pour la propriété `fonction`
 * Utiliser un filtre Twig pour dire de mettre la première lettre de leur nom et de leur prénom en Majuscule
 
+>À vous de chercher comment intégrer un filtre dans un tag Twig, may the force be with you
+
 Exemples de tags
 * `{% for people in peoples %}`
 * `{% if people.fonction == ... %}`
- 
-## Voir les données envoyés par le contrôleur
-`{% dump(peoples) %}`
-
-Cette commande permet de voir le contenu de votre entité sur votre vue là où vous le désirez, peut être très utile pour le debug.
 
 ## Intégrer un footer en include
 Nous allons à présent utiliser le tag `{% include '...' %}` pour charger plus facilement des portions de code qui seraient amenés à être réutilisé
