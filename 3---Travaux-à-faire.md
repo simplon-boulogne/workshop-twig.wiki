@@ -69,4 +69,7 @@ Cette commande permet de voir le contenu de votre entité sur votre vue là où 
 ## Intégrer un footer en include
 Nous allons à présent utiliser le tag `{% include '...' %}` pour charger plus facilement des portions de code qui seraient amenés à être réutilisé
 
+Par exemple, nous pouvons très bien faire un petit include de notre cher footer.
+Pensez donc à faire de votre block footer une page twig à part entière :)
+
 ## Utilisation d'un macro Twig
