@@ -20,6 +20,7 @@ Voici un exemple très simpliste d'un layout :
 ## Créer un thème enfant qui hérite de la base
 Nous allons créer un thème enfant qui va hérité du template de base.
 Nous allons utiliser le tag 
+
 `{% extends 'base.html.twig' %}`
 
 >Oh, ça ne vous rappelle rien ? Le mot clé extends comme en PHP!
