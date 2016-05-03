@@ -53,10 +53,12 @@ Dans le contrôleur, nous avons fait en sorte de binder le paramètre `peoples` 
 
 Vous allez donc utiliser les tags principaux de Twig pour afficher les contenus de l'entité
 * Grâce à une boucle, vous allez afficher les propriétés de chaque `people`
+    
     {% for people in peoples %}
     
 * Grâce aux conditions, vous allez afficher l'image `babyCoder.png` pour les personnes qui ont comme valeur `apprenant` pour la propriété `fonction`
 * Et afficher l'image `ninja.png` pour les personnes qui ont comme valeur `formateur` pour la propriété `fonction`
+    
     {% if ... %}
 
 Exemple 
