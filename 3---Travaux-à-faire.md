@@ -61,9 +61,12 @@ Exemples de tags
 * `{% for people in peoples %}`
 * `{% if people.fonction == ... %}`
  
-## Travailler avec les données envoyés par le contrôleur
-dump
+## Voir les données envoyés par le contrôleur
+`{% dump(peoples) %}`
+
+Cette commande permet de voir le contenu de votre entité sur votre vue là où vous le désirez, peut être très utile pour le debug.
 
 ## Intégrer un footer en include
+Nous allons à présent utiliser le tag `{% include '...' %}` pour charger plus facilement des portions de code qui seraient amenés à être réutilisé
 
 ## Utilisation d'un macro Twig
