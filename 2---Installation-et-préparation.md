@@ -9,6 +9,8 @@
 ## Installation du projet
     php bin/composer install
 
+>Il se peut qu'un erreur surgisse à la fin de l'installation, cette erreur est liée au cache vous pouvez l'ignorez ;)
+
 Installation de toutes les dépendances de Symfony pour le projet et le paquet `fixtures` (déjà présent dans le composer.json et dans le kernel)
 
 Lien vers la doc `fixtures` (permet de générer des données dans votre base de donnée déjà présentes dans le projet : https://packagist.org/packages/doctrine/doctrine-fixtures-bundle
@@ -29,5 +31,11 @@ Grâce à la commande suivante nous allons utiliser `fixtures` pour insérer ces
     php bin/console doctrine:fixtures:load
 
 ![fixtures](https://github.com/simplon-boulogne/workshop-twig/blob/master/web/screens/fixtures.png)
+
+## Comment le lancer le serveur Symfony ?
+
+    php bin/console server:run
+
+Penser à bien lancer votre serveur pour voir le résultat dans votre navigateur 
 
 Vous êtes à présent prêt pour démarrer 💃 
