@@ -28,4 +28,6 @@ Grâce à la commande suivante nous allons utiliser `fixtures` pour insérer ces
 
     php bin/console doctrine:fixtures:load
 
-Vous êtes à présent prêt pour démarrer :D
+![fixtures](https://github.com/simplon-boulogne/workshop-twig/blob/master/web/screens/fixtures.png)
+
+Vous êtes à présent prêt pour démarrer 💃 
