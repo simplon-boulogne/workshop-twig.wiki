@@ -73,3 +73,7 @@ Par exemple, nous pouvons très bien faire un petit include de notre cher footer
 Pensez donc à faire de votre block footer une page twig à part entière :)
 
 ## Utilisation d'un macro Twig
+Voici une fonctionnalité intéressante de la part de Twig, l'utilisation des macros.
+Un macro permet de définir une fonction Twig dans un fichier à part entière et de l'implémenter ailleurs.
+
+Voici un exemple de définition d'un macro dans un fichier 
