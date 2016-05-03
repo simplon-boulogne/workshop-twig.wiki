@@ -4,17 +4,22 @@
 ## Cloner le repo
     cd workshop_twig
     git init
+    git clone https://github.com/simplon-boulogne/workshop-twig.git
 
-Permet de ne pas oublier d'initialiser votre projet local avec un dossier .git
+## Installation du projet
+    php bin/composer install
 
-
-## php bin/composer install
-Installation de toutes les dépendances de Symfony pour le projet et le paquet fixtures (déjà présent dans le composer.json)
+Installation de toutes les dépendances de Symfony pour le projet et le paquet fixtures (déjà présent dans le composer.json et dans le kernel)
 
 Lien vers la doc : https://packagist.org/packages/doctrine/doctrine-fixtures-bundle
 
 ## Créer une base de donnée vierge sur PhpMyAdmin (votre local)
+Accèder à votre instance de PhpMyAdmin et créez une nouvelle base de données.
+
 ## Créer la structure de votre base de donnée depuis Doctrine
-    php bin/composer schema:update --force
+    php bin/console doctrine:schema:update --force
+
 ## Insérer les données présentes (mocks) dans votre base de données via fixtures-bundle 
     php bin/console doctrine:fixtures:load
+
+Vous êtes à présent près pour démarrer :D
