@@ -89,3 +89,17 @@ Et un exemple d'intégration de ce macro dans une autre vue Twig
     {% import "::functions.html.twig" as funcs %}
     {{ funcs.input() }}
 
+À présent nous allons externaliser la condition d'affichage des image pour les apprenants et formateurs.
+Vous allez donc créer un macro externe `functions.html.twig` et le charger dans votre vue `index.html.twig`
+
+>Pensez bien à envoyer les données en paramètre dans votre appel de votre macro ;)
+
+## You win
+
+Bravo, vous avez à présent manipuler les principales fonctionnalités du moteur de template Twig! Vous pouvez être fier de vous :)
+
+Vous êtes à présent bien armé pour affronter les regardes des gros dev Symfony qui vous demanderont d'afficher leurs méchantes données
+
+See you next workshop!
+
+_Ce programme vous a été présenté par notre cher Justin et Maxime, enjoy!_
