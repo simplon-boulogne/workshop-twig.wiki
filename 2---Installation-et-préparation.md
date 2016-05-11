@@ -9,7 +9,7 @@
 ## Installation du projet
     php bin/composer install
 
->Il se peut qu'un erreur surgisse à la fin de l'installation, cette erreur est liée au cache vous pouvez l'ignorer ;)
+>Il se peut qu'un erreur surgisse à la fin de l'installation, cette erreur est liée au cache, vous devez vous donnez les droits d'écriture dans /var/cache ;)
 
 Installation de toutes les dépendances de Symfony pour le projet et le paquet `fixtures` (déjà présent dans le composer.json et dans le kernel)
 
