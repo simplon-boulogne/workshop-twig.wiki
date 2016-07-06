@@ -30,7 +30,7 @@ Grâce à la commande suivante nous allons utiliser `fixtures` pour insérer ces
 
     php bin/console doctrine:fixtures:load
 
-![fixtures](https://github.com/simplon-boulogne/workshop-twig/blob/master/web/screens/fixtures.png)
+![fixtures](web/screens/fixtures.png)
 
 ## Comment le lancer le serveur Symfony ?
 
